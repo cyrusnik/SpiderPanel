@@ -1,0 +1,10 @@
+{
+  "name": "spiderpanel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpiderPanel - Python/FastAPI application. Build and runtime are handled by the Dockerfile and Python tooling.",
+  "scripts": {
+    "build": "node -e \"process.stdout.write('No JS build step: Python project built via Dockerfile.\\n')\"",
+    "start": "python -m uvicorn main:app --host 0.0.0.0 --port 8080"
+  }
+}
